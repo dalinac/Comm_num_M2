@@ -5,12 +5,11 @@ Dalina CHABANE - Abderraouf MESSAOUDI
 | Dossier | Contenu |
 |---|---|
 | `CM/` | Supports de cours (PDF) et notes annotées (Xournal++) |
-| `TD/` | Sujets de TD |
 | `Dropoff_python_CM1_CD/` | Codes Python du CM1 (codage de source) |
 | `TP1/` | Ressources du TP1 |
 | `LAB_2/` | Ressources du LAB 2 |
 | `LAB_3_Codage_de_canal/` | TP codage de canal (MATLAB) |
-| `MPEG/` | Ressources MPEG |
+| `TDAO1_CM1_MPEG/` | TDAO1 du chapitre 1 (codage audio MPEG) : sujet et codes rendus |
 
 ## LAB 3 - Codage de canal
 
